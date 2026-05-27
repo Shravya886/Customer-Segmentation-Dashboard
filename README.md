@@ -34,4 +34,4 @@ This project is an interactive customer analytics dashboard built using Tableau.
 - customer_data.csv
 
 ## Author
-Shravya
+Shravya Mididoodi
