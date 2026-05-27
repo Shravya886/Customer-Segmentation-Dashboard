@@ -1,0 +1,16 @@
+CustomerID,Age,Gender,Region,PurchaseAmount,PurchaseFrequency,CustomerType
+C001,22,Female,North,12000,15,Premium
+C002,35,Male,South,5000,7,Regular
+C003,28,Female,East,3000,4,Budget
+C004,45,Male,West,20000,20,Premium
+C005,32,Female,North,8000,10,Regular
+C006,26,Male,South,2500,3,Budget
+C007,38,Female,East,15000,17,Premium
+C008,29,Male,West,7000,8,Regular
+C009,41,Female,North,18000,19,Premium
+C010,24,Male,South,3500,5,Budget
+C011,30,Female,East,9000,11,Regular
+C012,36,Male,West,22000,22,Premium
+C013,27,Female,North,4000,6,Budget
+C014,33,Male,South,10000,12,Regular
+C015,40,Female,East,25000,25,Premium
